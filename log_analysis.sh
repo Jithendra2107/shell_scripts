@@ -2,7 +2,7 @@
 
 LOG_DIR="/home/jithendra/logs"
 ERROR_PATTREN=("ERROR" "FATAL" "CRITICAL")
-LOG_REPORT="/home/jithendra/logs"
+LOG_REPORT="/home/jithendra/logs/log_report.txt"
 
 LOG_FILES=$(find "$LOG_DIR" -name "*.log" -mtime -1) 
 echo -e "Log Files:\n$LOG_FILES" > "$LOG_REPORT"
